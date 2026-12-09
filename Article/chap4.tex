@@ -1,0 +1,146 @@
+\section{\textcolor{bleufonce}{Application pratique en Python}}
+
+\subsection{\textcolor{bleu}{Présentation du problème}}
+
+Pour illustrer les techniques présentées, nous avons choisi un problème
+simple : créer une fonction Python capable de déterminer si un nombre
+entier est pair ou impair.
+
+Un nombre est pair lorsque le reste de sa division par 2 est égal à zéro.
+Dans le cas contraire, il est impair.
+
+\subsection{\textcolor{bleu}{Les prompts utilisés}}
+
+Les cinq techniques sont appliquées à la même tâche afin de comparer
+leurs formulations.
+
+\begin{enumerate}
+    \item \textbf{Zero-Shot :} Écris une fonction Python qui vérifie si
+    un nombre est pair ou impair.
+
+    \item \textbf{One-Shot :} Exemple : pour 4, affiche Pair. Écris une
+    fonction Python qui vérifie si un nombre est pair ou impair en suivant
+    cet exemple.
+
+    \item \textbf{Few-Shot :} 4 donne Pair, 7 donne Impair et 10 donne Pair.
+    Écris une fonction Python qui respecte ces exemples.
+
+    \item \textbf{Role Prompting :} Tu es un professeur de Python.
+    Écris une fonction qui vérifie si un nombre est pair ou impair et
+    explique son fonctionnement à un débutant.
+
+    \item \textbf{Structured Prompting :} Rôle : professeur de Python.
+    Tâche : vérifier si un nombre est pair ou impair.
+    Contrainte : utiliser un code simple.
+    Format : présenter le code puis une courte explication.
+\end{enumerate}
+
+\subsection{\textcolor{bleu}{Exemple de programme}}
+
+Voici un exemple de fonction Python qui résout le problème choisi.
+
+\begin{verbatim}
+def verifier_nombre(nombre):
+    if nombre % 2 == 0:
+        return "Pair"
+    else:
+        return "Impair"
+
+print(verifier_nombre(4))
+print(verifier_nombre(7))
+\end{verbatim}
+
+Le résultat obtenu est :
+
+\begin{verbatim}
+Pair
+Impair
+\end{verbatim}
+
+La fonction reçoit un nombre en paramètre. L'opérateur \texttt{\%}
+calcule le reste de la division. Si ce reste est égal à zéro, la fonction
+retourne \texttt{"Pair"}. Sinon, elle retourne \texttt{"Impair"}.
+
+\subsection{\textcolor{bleu}{Vérification du programme}}
+
+Nous utilisons plusieurs valeurs pour vérifier le fonctionnement
+de la fonction.
+
+\begin{table}[htbp]
+    \centering
+    \begin{tabular}{|c|c|c|}
+        \rowcolor{bleufonce}
+        \hline
+        \textbf{Nombre} & \textbf{Résultat attendu} & \textbf{Résultat obtenu} \\ \hline
+        4 & Pair & Pair \\ \hline
+        7 & Impair & Impair \\ \hline
+        10 & Pair & Pair \\ \hline
+        0 & Pair & Pair \\ \hline
+        15 & Impair & Impair \\ \hline
+    \end{tabular}
+    \caption{Vérification de la fonction Python}
+    \label{tab:tests}
+\end{table}
+
+Les résultats du tableau \ref{tab:tests} correspondent aux résultats
+attendus pour les cas testés.
+
+\section{\textcolor{bleufonce}{Discussion}}
+
+Cette application montre que les cinq techniques peuvent être utilisées
+pour résoudre un même problème. Le Zero-Shot convient à une tâche simple.
+Le One-Shot et le Few-Shot permettent de préciser le résultat attendu
+grâce à des exemples. Le Role Prompting adapte l'explication au profil
+de l'utilisateur, tandis que le Structured Prompting organise les
+instructions de manière claire.
+
+Pour mesurer précisément les performances de ces techniques, il faudrait
+exécuter chaque prompt dans les mêmes conditions et comparer les réponses
+réellement obtenues. L'exemple présenté illustre donc leur fonctionnement,
+sans prétendre établir un classement expérimental.
+
+\section{\textcolor{bleufonce}{Conclusion}}
+
+Le Prompt Engineering constitue une compétence utile pour communiquer
+avec les systèmes d'intelligence artificielle. La qualité d'une réponse
+dépend en partie de la clarté et de la précision de la demande.
+
+Dans cet article, nous avons présenté les éléments d'un prompt efficace
+ainsi que cinq techniques de formulation : Zero-Shot, One-Shot, Few-Shot,
+Role Prompting et Structured Prompting. L'application en Python a permis
+d'illustrer ces techniques à travers la vérification d'un nombre pair
+ou impair.
+
+Le choix d'une technique dépend de la nature de la tâche et du résultat
+recherché. Il reste également nécessaire de vérifier les réponses
+produites par l'intelligence artificielle.
+
+\newpage
+
+\section*{Résumé}
+
+Le Prompt Engineering consiste à formuler des instructions claires et
+précises afin d'obtenir des réponses adaptées de la part des systèmes
+d'intelligence artificielle. Cet article présente les principes de cette
+méthode, les éléments d'un prompt efficace et cinq techniques de formulation :
+Zero-Shot, One-Shot, Few-Shot, Role Prompting et Structured Prompting.
+Une application pratique basée sur un problème simple en Python permet
+d'illustrer ces différentes techniques.
+
+\noindent\textbf{Mots-clés :}
+Intelligence artificielle, Prompt Engineering, prompt, Zero-Shot,
+One-Shot, Few-Shot, Python.
+
+\section*{Bibliographie}
+
+\begin{enumerate}
+    \item OpenAI, \textit{Prompt Engineering Guide}, documentation sur
+    la formulation des prompts.
+
+    \item Google, \textit{Prompt Design Strategies}, ressources sur
+    les stratégies de conception des prompts.
+
+    \item Python Software Foundation, \textit{Python Documentation}.
+
+    \item Anthropic, \textit{Prompt Engineering Overview}.
+\end{enumerate}
