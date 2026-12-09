@@ -1,0 +1,93 @@
+\section{Les techniques de formulation des prompts}
+
+\begin{frame}{3.1 -- Zero-Shot Prompting}
+
+\begin{block}{Explication}
+On donne une instruction directement à l'IA, sans lui fournir d'exemple.
+\end{block}
+
+\textbf{Exemple de prompt :}
+
+\begin{quote}
+Écris une fonction Python qui calcule la somme de deux nombres.
+\end{quote}
+
+\textbf{Idée principale :} l'IA répond à partir de sa connaissance générale.
+
+\end{frame}
+
+\begin{frame}{3.2 -- One-Shot Prompting}
+
+\begin{block}{Explication}
+On donne un seul exemple à l'IA pour lui montrer le résultat souhaité.
+\end{block}
+
+\textbf{Exemple de prompt :}
+
+\begin{quote}
+Exemple : \texttt{carre(3)} retourne \texttt{9}.
+
+Écris une fonction Python qui calcule le carré d'un nombre en suivant cet exemple.
+\end{quote}
+
+\textbf{Idée principale :} un exemple aide l'IA à comprendre le format attendu.
+
+\end{frame}
+
+\begin{frame}{3.3 -- Few-Shot Prompting}
+
+\begin{block}{Explication}
+On donne plusieurs exemples à l'IA pour mieux guider sa réponse.
+\end{block}
+
+\textbf{Exemple de prompt :}
+
+\begin{quote}
+\texttt{carre(2)} retourne \texttt{4}.
+
+\texttt{carre(3)} retourne \texttt{9}.
+
+Écris une fonction Python qui calcule le carré d'un nombre en suivant ces exemples.
+\end{quote}
+
+\textbf{Idée principale :} plusieurs exemples permettent de mieux guider la réponse.
+
+\end{frame}
+
+\begin{frame}{3.4 -- Role Prompting}
+
+\begin{block}{Explication}
+On demande à l'IA d'adopter un rôle précis, par exemple celui d'un professeur
+ou d'un développeur.
+\end{block}
+
+\textbf{Exemple de prompt :}
+
+\begin{quote}
+Tu es un professeur de Python. Explique la différence entre
+\texttt{print()} et \texttt{return} avec des exemples simples.
+\end{quote}
+
+\textbf{Idée principale :} le rôle aide à adapter le ton et le niveau de l'explication.
+
+\end{frame}
+
+\begin{frame}{3.5 -- Structured Prompting}
+
+\begin{block}{Explication}
+On organise la demande en plusieurs parties pour éviter les ambiguïtés.
+\end{block}
+
+\textbf{Exemple de prompt :}
+
+\begin{itemize}
+    \item \textbf{Rôle :} professeur de Python.
+    \item \textbf{Contexte :} étudiant débutant.
+    \item \textbf{Tâche :} expliquer les listes en Python.
+    \item \textbf{Contraintes :} utiliser des mots simples.
+    \item \textbf{Format :} donner une explication et deux exemples de code.
+\end{itemize}
+
+\textbf{Idée principale :} une demande structurée facilite la compréhension de la tâche.
+
+\end{frame}
