@@ -1,0 +1,43 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{lipsum}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+
+\definecolor{bleufonce}{RGB}{25,55,95}
+\definecolor{bleu}{RGB}{35,105,160}
+\definecolor{bleuclair}{RGB}{220,235,247}
+
+\title{
+    \includegraphics[width=0.82\textwidth]{logo-enta-dakhla.png}
+    \\[0.8cm]
+    \textcolor{bleufonce}{\textbf{Le Prompt Engineering}}\\
+    \large Comment communiquer efficacement avec une intelligence artificielle ?
+}
+
+\author{
+Hamza Abiad \and
+Yasser Benhmourrou \and
+Adam Ait Bihi \and
+Walid Qasdi
+}
+
+\date{Année universitaire 2026--2027}
+
+\begin{document}
+
+\maketitle
+
+\newpage
+\tableofcontents
+\newpage
+
+\input{chap1}
+\input{chap2}
+\input{chap3}
+\input{chap4}
+
+\end{document}
