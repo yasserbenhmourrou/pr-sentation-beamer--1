@@ -1,0 +1,93 @@
+\section{\textcolor{bleufonce}{Les techniques de formulation des prompts}}
+
+Il existe plusieurs techniques pour guider l'intelligence artificielle.
+Cet article présente cinq techniques principales.
+
+\subsection{\textcolor{bleu}{Zero-Shot Prompting}}
+
+Le Zero-Shot Prompting consiste à donner une instruction sans fournir
+d'exemple préalable.
+
+\textbf{Exemple :}
+Écris une fonction Python qui calcule la somme de deux nombres.
+
+Cette technique est simple et rapide. Elle convient surtout aux tâches
+simples et bien définies.
+
+\subsection{\textcolor{bleu}{One-Shot Prompting}}
+
+Le One-Shot Prompting consiste à fournir un seul exemple avant de demander
+à l'intelligence artificielle d'effectuer une tâche similaire.
+
+\textbf{Exemple :}
+Exemple : carre(3) retourne 9. Écris une fonction Python qui calcule
+le carré d'un nombre en suivant cet exemple.
+
+L'exemple aide l'intelligence artificielle à comprendre le format ou
+le comportement attendu.
+
+\subsection{\textcolor{bleu}{Few-Shot Prompting}}
+
+Le Few-Shot Prompting consiste à fournir plusieurs exemples pour mieux
+guider la réponse.
+
+\textbf{Exemple :}
+carre(2) retourne 4 ; carre(3) retourne 9 ; carre(4) retourne 16.
+Écris une fonction Python qui calcule le carré d'un nombre en respectant
+ces exemples.
+
+Cette technique permet de présenter plusieurs cas, mais elle demande
+davantage de préparation.
+
+\subsection{\textcolor{bleu}{Role Prompting}}
+
+Le Role Prompting consiste à demander à l'intelligence artificielle
+d'adopter un rôle précis, comme celui d'un professeur ou d'un développeur.
+
+\textbf{Exemple :}
+Tu es un professeur de Python. Explique la différence entre
+\texttt{print()} et \texttt{return} avec des exemples simples destinés
+à un débutant.
+
+Cette technique permet d'adapter le niveau et le style de la réponse.
+
+\subsection{\textcolor{bleu}{Structured Prompting}}
+
+Le Structured Prompting consiste à organiser la demande en plusieurs
+parties clairement définies.
+
+\textbf{Exemple :}
+
+\begin{itemize}
+    \item \textbf{Rôle :} professeur de Python.
+    \item \textbf{Contexte :} étudiant débutant.
+    \item \textbf{Tâche :} expliquer les listes en Python.
+    \item \textbf{Contraintes :} utiliser des mots simples.
+    \item \textbf{Format :} donner une explication et deux exemples.
+\end{itemize}
+
+Cette méthode réduit les ambiguïtés et permet de préciser le résultat
+attendu.
+
+\subsection{\textcolor{bleu}{Comparaison des techniques}}
+
+Le tableau suivant résume le principe de chaque technique.
+
+\begin{table}[htbp]
+    \centering
+    \begin{tabular}{|l|l|}
+        \rowcolor{bleufonce}
+        \hline
+        Technique & Principe \\ \hline
+        Zero-Shot & Donner une instruction sans exemple. \\ \hline
+        One-Shot & Fournir un seul exemple. \\ \hline
+        Few-Shot & Fournir plusieurs exemples. \\ \hline
+        Role Prompting & Attribuer un rôle précis à l'IA. \\ \hline
+        Structured Prompting & Organiser la demande en plusieurs parties. \\ \hline
+    \end{tabular}
+    \caption{Comparaison des cinq techniques de Prompt Engineering}
+    \label{tab:techniques}
+\end{table}
+
+Comme le montre le tableau \ref{tab:techniques}, chaque technique possède
+un principe différent. Le choix dépend de la tâche et du résultat recherché.
