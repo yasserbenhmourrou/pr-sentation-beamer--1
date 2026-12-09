@@ -1,0 +1,118 @@
+\section{Application pratique et comparaison}
+
+\begin{frame}{4.1 -- Objectif de l'expérience}
+L'objectif de cette expérience est de comparer plusieurs prompts
+afin de comprendre l'influence de leur formulation sur les réponses
+générées par l'intelligence artificielle.
+
+\begin{block}{Objectif}
+Observer comment la précision et la structure d'un prompt
+peuvent améliorer la qualité de la réponse.
+\end{block}
+\end{frame}
+
+\begin{frame}{4.2 -- Présentation des prompts}
+Nous allons utiliser cinq types de prompts :
+
+\begin{enumerate}
+    \item Zero-Shot Prompting
+    \item One-Shot Prompting
+    \item Few-Shot Prompting
+    \item Role Prompting
+    \item Structured Prompting
+\end{enumerate}
+
+Chaque prompt sera utilisé pour demander à l'IA de résoudre
+un même problème en Python.
+\end{frame}
+
+\begin{frame}[fragile]{4.3 -- Exemple pratique en Python}
+
+\textbf{Problème :} écrire un programme qui indique si un nombre
+est pair ou impair.
+
+\begin{block}{Code Python}
+\begin{lstlisting}[language=Python]
+n = int(input("Donner un nombre : "))
+
+if n % 2 == 0:
+    print("Nombre pair")
+else:
+    print("Nombre impair")
+\end{lstlisting}
+\end{block}
+
+\end{frame}
+
+\begin{frame}{4.4 -- Évaluation des résultats}
+
+Pour comparer les réponses obtenues, nous utilisons
+les critères suivants :
+
+\begin{itemize}
+    \item La précision de la réponse.
+    \item La clarté de l'explication.
+    \item La simplicité du code.
+    \item Le respect de la consigne.
+\end{itemize}
+
+\begin{exampleblock}{Observation}
+Un prompt précis et bien structuré permet généralement
+d'obtenir une réponse plus adaptée.
+\end{exampleblock}
+
+\end{frame}
+
+\begin{frame}{4.5 -- Comparaison et analyse}
+
+\begin{table}
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Technique} & \textbf{Guidage} \\
+\hline
+Zero-Shot & Faible \\
+\hline
+One-Shot & Moyen \\
+\hline
+Few-Shot & Bon \\
+\hline
+Role Prompting & Adapté au rôle \\
+\hline
+Structured Prompting & Très précis \\
+\hline
+\end{tabular}
+\end{table}
+
+\textbf{Conclusion :} le choix de la technique dépend
+du problème et du résultat souhaité.
+
+\end{frame}
+
+\section{Conclusion générale}
+
+\begin{frame}{Conclusion générale}
+
+Le Prompt Engineering est une compétence importante
+pour mieux communiquer avec les outils d'intelligence artificielle.
+
+\begin{itemize}
+    \item Un bon prompt améliore la qualité des réponses.
+    \item Les techniques de formulation permettent de mieux guider l'IA.
+    \item Il est important de vérifier les résultats générés.
+\end{itemize}
+
+\begin{block}{Message final}
+La qualité de la réponse dépend en grande partie
+de la qualité de la question posée.
+\end{block}
+
+\end{frame}
+
+\begin{frame}
+\centering
+\vspace{1.5cm}
+
+{\Huge \textcolor{titleblue}{\textbf{Merci pour votre attention !}}}
+
+\end{frame}
